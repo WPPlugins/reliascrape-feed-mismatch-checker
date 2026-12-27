@@ -1,0 +1,38 @@
+.fmc .fmc-lead { font-size: 14px; max-width: 760px; }
+.fmc .fmc-card { background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 4px 20px 16px; margin: 16px 0; max-width: 1400px; }
+.fmc .fmc-tiles { display: flex; gap: 12px; flex-wrap: wrap; list-style: none; margin: 12px 0; padding: 0; }
+.fmc .fmc-tiles li { border: 1px solid #dcdcde; border-left-width: 4px; border-radius: 3px; padding: 8px 14px; min-width: 140px; }
+.fmc .fmc-tiles a { text-decoration: none; color: inherit; }
+.fmc .fmc-tiles strong { font-size: 22px; display: block; }
+.fmc .fmc-e { border-left-color: #d63638 !important; }
+.fmc .fmc-w { border-left-color: #dba617 !important; }
+.fmc .fmc-n { border-left-color: #72aee6 !important; }
+.fmc .fmc-c { border-left-color: #00a32a !important; }
+.fmc .fmc-codes a.current { font-weight: 600; color: #000; }
+.fmc .fmc-table td { vertical-align: top; }
+.fmc .fmc-badge { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 8px; background: #f0f0f1; }
+.fmc tr.fmc-sev-error .fmc-badge { background: #fcf0f1; color: #8a2424; }
+.fmc tr.fmc-sev-warning .fmc-badge { background: #fcf9e8; color: #6e4f00; }
+.fmc tr.fmc-sev-notice .fmc-badge { background: #f0f6fc; color: #0a4b78; }
+.fmc .fmc-progress { height: 8px; background: #f0f0f1; border-radius: 4px; overflow: hidden; margin-top: 8px; max-width: 600px; }
+.fmc .fmc-bar { height: 100%; width: 0; background: #2271b1; transition: width .3s; }
+.fmc .fmc-error { color: #d63638; }
+.fmc .fmc-bad { color: #d63638; font-weight: 600; }
+.fmc .fmc-ok { color: #00a32a; font-weight: 600; }
+.fmc .fmc-img { background: #f6f7f7; border-left: 4px solid #dba617; padding: 8px 12px; }
+.fmc .fmc-card { overflow-wrap: anywhere; }
+.fmc .fmc-table { table-layout: fixed; }
+.fmc .fmc-table th:last-child { width: 34%; }
+.fmc .fmc-table code { white-space: normal; }
+.fmc input { max-width: 100%; }
+@media (max-width: 960px) {
+	.fmc #fmc-report, .fmc #fmc-preview { overflow-x: auto; }
+	.fmc .fmc-table { min-width: 860px; }
+	.fmc #fmc-preview table { min-width: 510px; }
+	.fmc .fmc-card { padding: 4px 12px 14px; }
+}
+
+.fmc .fmc-monitor { padding: 11px 14px; margin: 14px 0; background: #f0f6fc; border-left: 3px solid #2271b1; }
+.fmc .fmc-monitor summary { color: #135e96; font-weight: 600; cursor: pointer; }
+.fmc .fmc-monitor summary:focus-visible { outline: 2px solid #135e96; }
+.fmc .fmc-monitor p { max-width: 75ch; }
